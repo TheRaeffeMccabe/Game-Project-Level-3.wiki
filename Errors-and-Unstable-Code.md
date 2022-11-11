@@ -1,0 +1,2 @@
+Currently the games code is unstable. This is due to a JS fault which Me or my friends cannot locate.
+One of the errors is playerMove is not defined. This is questionable as it is defined in the Index "Avatar.playermove"
